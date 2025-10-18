@@ -1,0 +1,9 @@
+I have been homebrewing since 2007. I am a recognized BJCP judge and an AHA
+member.
+
+Here are a few awards I'm proud of:
+
+* Gold -- National Homebrew Competiton (2014) -- [[Tupelo Mead|brewing/nhc-2014-gold-medal-tupelo-mead]]
+* Bronze -- National Homebrew Competition (2018) -- [[Hefewezien|brewing/a-lovely-hefe]]
+
+[[!inline pages="page(./brewing/*) and !*/Discussion" actions=no archive=yes trail=yes limit=20]]

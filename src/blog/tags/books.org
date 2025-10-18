@@ -1,0 +1,7 @@
+[[!meta redir="/books"]]
+#+TITLE: Books
+[[!meta title="Books"]]
+
+If you are on this page, my redirect skills have failed and I am
+sorry. If you want to see things about books that I have written
+then check out my [[Book Things|books]] page.
