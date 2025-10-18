@@ -1,0 +1,2 @@
+:set prompt "%s\n\ESC[0;32mλ> \ESC[m"
+

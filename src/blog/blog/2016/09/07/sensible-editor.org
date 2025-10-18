@@ -1,0 +1,17 @@
+#+TITLE: sensible-editor
+#+AUTHOR: Tyler Cipriani
+#+DATE: 2016-09-07 16:34:11
+[[!meta author="Tyler Cipriani"]]
+[[!meta copyright="""
+Copyright &copy; 2017 Tyler Cipriani
+"""]]
+[[!meta license="""
+Creative Commons Attribution-ShareAlike License
+"""]]
+[[!meta title="sensible-editor"]]
+[[!meta date="2016-09-07 16:34:11"]]
+[[!tag TIL]]
+
+=sensible-editor= is a shell script in Debian at =/usr/bin/sensible-editor= that selects a *sensible editor*.
+
+See also: =sensible-{browser,editor,pager}=

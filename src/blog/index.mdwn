@@ -1,0 +1,24 @@
+[[!meta copyright="""
+Copyright &copy; 2020 Tyler Cipriani
+"""]]
+[[!meta license="""
+[[Creative Commons Attribution-ShareAlike License|https://creativecommons.org/licenses/by-sa/4.0/]]
+"""]]
+[[!meta title="Hello."]]
+[[!meta openid="https://openid.tylercipriani.com/" server="https://openid.tylercipriani.com/" xrds-location="https://openid.tylercipriani.com/xrds/thcipriani"]]
+
+# Howdy. I'm Tyler.
+
+* I [[blog]], often about tech stuff.
+* I enjoy a good [[book|books]].
+* I have taken a [[photo|tags/photos]] or two in my day.
+* Several times, I've seen [[birds]] in my yard.
+* I [[make beer|brewing]].
+* I like [coffee](https://tylercipriani.com/coffee-extract).
+
+<figure>
+<img title="Hello World." src="https://photos.tylercipriani.com/thumbs/6b/d5b2a030fee4ac2e92b296e09ee0c5/large.jpg" alt="Tyler Cipriani">
+<figcaption>Hello World.</figcaption>
+</figure>
+
+[[!inline pages=sidebar raw=yes]]

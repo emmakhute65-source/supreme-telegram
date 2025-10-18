@@ -1,0 +1,4 @@
+[[!meta title="Vienna photos"]]
+
+[[!inline pages="tagged(vienna)" actions="no" archive="yes"
+feedshow=10 trail=yes]]
